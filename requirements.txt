@@ -1,0 +1,5 @@
+PySide6==6.7.2
+feedparser==6.0.11
+Flask==3.0.3
+# Windows-only:
+pywin32==306; platform_system == "Windows"
