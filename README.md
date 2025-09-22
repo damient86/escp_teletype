@@ -1,6 +1,8 @@
 # ESC/P Teletype
 
-A simple Python GUI program that lets you use a vintage dot-matrix printer like a receiving teletype.
+<img src="interface.png">
+
+A simple Python GUI program that lets you use a dot-matrix printer like a receiving teletype.
 Instead of sending page formatted print jobs, it prints and feeds one line at a time.
 
 It is capable of receiving and printing:
@@ -14,7 +16,7 @@ This allows the printer to spool dynamically updated data.
 
 - **Printer connection**  
   `CR+LF` (carriage return + line feed) moves the paper up one line and returns the print head to the left.  
-  -- *Adherance to this behaviour can depend on specific printer settings.*
+  -- *Adherance to this behaviour can depend on specific printer settings.*  
   Optional codes can turn **bold**, **underline**, or **condensed** on and off.  
 
 - **Init (ESC @)**  
@@ -27,7 +29,7 @@ This allows the printer to spool dynamically updated data.
   The app can watch an RSS/Atom feed or a *JSON file. Every new item is sent to the printer as a line of text that will be printed immediately. **See JSON behaviour*
 
 - **HTTP ingest**  
-  A small webserver on the local machine can accept JSON from other programs
+  A small webserver on the local machine that can accept JSON from other programs
 
   Example curl via (PowerShell):  
   ```powershell
@@ -66,7 +68,7 @@ The default behaiour of the scraper is as follows:
 
 ## Setting up your printer in Windows
 
-To make this work reliably with a vintage dot-matrix or impact printer:
+To make this work reliably with a dot-matrix printer in modern Windows:
 
 1. **Add the printer** in Windows as a **Generic / Text Only** printer.  
    - Control Panel → Devices and Printers → Add Printer.  
